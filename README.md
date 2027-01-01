@@ -101,7 +101,7 @@
 │   ├── oof_cm_pr_curve.png
 │   └── top_coefficients.png
 ├── src/
-│   └── transformers.py                      # 커스텀 전처리 모듈 및 오버샘플링 함수
+│   └── code_artifact.py                      # 커스텀 전처리 모듈 및 오버샘플링 함수
 └── notebooks/
     └── bankruptcy_prediction_portfolio.ipynb # EDA, OOF 검증, 시각화 및 확장 실험
 ```
